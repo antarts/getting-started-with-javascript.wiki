@@ -1,0 +1,1 @@
+让githubwiki变成图床
