@@ -1,1 +1,1 @@
-让githubwiki变成图床
+[让githubwiki变成图床](https://github.com/antarts/getting-started-with-javascript/blob/use_githubwiki_be_image_hosting/topics/%E8%AE%A9githubwiki%E5%8F%98%E6%88%90%E5%9B%BE%E5%BA%8A.md)
